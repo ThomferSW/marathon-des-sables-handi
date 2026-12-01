@@ -210,13 +210,11 @@ body {
 }
 
 .page-panel {
-    border-color: #786b5d;
     background: #ffffff;
     box-shadow: 0 8px 24px rgba(45, 34, 25, 0.12);
 }
 
 .page-panel--dark {
-    border-color: #2d2219;
     background: #2d2219;
     color: #ffffff;
 }
@@ -252,7 +250,6 @@ body {
 }
 
 .page-callout {
-    border-left-color: var(--color-accent);
     background: var(--color-bg-section);
 }
 

@@ -71,6 +71,22 @@
     font-size: 1.04rem;
 }
 
+.about-photo {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin: 0 0 clamp(32px, 5vw, 56px);
+    overflow: hidden;
+    box-shadow: 0 12px 32px rgba(45, 34, 25, 0.12);
+}
+
+.about-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 45%;
+}
+
 .page-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -80,7 +96,6 @@
 .page-panel {
     min-width: 0;
     padding: clamp(24px, 4vw, 38px);
-    border: 1px solid rgba(45, 34, 25, 0.1);
     background: var(--color-bg-card);
     box-shadow: 0 12px 32px rgba(45, 34, 25, 0.08);
 }
@@ -105,7 +120,6 @@
 }
 
 .page-panel--dark {
-    border-color: #2d2219;
     background: #2d2219;
     color: #fdf8f2;
 }
@@ -136,7 +150,6 @@
     flex-direction: column;
     align-items: center;
     padding: clamp(22px, 3vw, 32px);
-    border: 1px solid rgba(45, 34, 25, 0.12);
     background: var(--color-bg-card);
     box-shadow: 0 12px 32px rgba(45, 34, 25, 0.08);
     text-align: center;
@@ -150,6 +163,15 @@
     align-items: center;
     justify-content: center;
     margin-bottom: 20px;
+}
+
+.supporter-logo--sunrise {
+    overflow: hidden;
+}
+
+.supporter-logo--sunrise img {
+    filter: contrast(1.35);
+    transform: scale(2.5);
 }
 
 .supporter-logo img {
@@ -237,7 +259,7 @@
 .page-callout {
     margin-top: clamp(28px, 5vw, 48px);
     padding: clamp(24px, 4vw, 36px);
-    border-left: 4px solid var(--color-accent);
+    border-left: 0;
     background: #f3ebe1;
 }
 

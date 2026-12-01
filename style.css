@@ -138,6 +138,8 @@ ul {
     margin-left: 50px;
     margin-right: 1100px;
     object-fit: contain;
+    transform: scale(1.6);
+    transform-origin: center;
 }
 
 .images-container img {
@@ -282,6 +284,12 @@ ul {
 }
 
 /* STYLE DES CARTES */
+.card-box,
+.page-panel,
+.supporter-card {
+    border: 1px solid rgba(45, 34, 25, 0.1);
+}
+
 .card-box {
     width: 420px;
     padding: 30px;
@@ -361,6 +369,8 @@ ul {
     width: 70px;
     height: auto;
     margin-bottom: 15px;
+    transform: scale(1.5);
+    transform-origin: left center;
 }
 
 .footer-col p {
