@@ -57,6 +57,11 @@
     text-align: center;
 }
 
+.project-intro,
+.project-origin {
+    text-align: left;
+}
+
 .page-intro h2,
 .page-section h2 {
     margin: 0 0 16px;
